@@ -1,0 +1,3 @@
+subject,body,from,reply_to,return_path
+"Urgent account verification","Verify your password immediately at http://192.0.2.44/login","notice@account-alert.example.test","helpdesk@external-mail.example.test",""
+"Weekly service summary","Your weekly summary is ready in the official app. No action is required.","updates@example.com","",""

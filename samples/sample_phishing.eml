@@ -1,0 +1,12 @@
+From: Account Support <notice@account-alert.example.test>
+Reply-To: helpdesk@external-mail.example.test
+Return-Path: <bounce@account-alert.example.test>
+To: learner@example.com
+Subject: Urgent: account verification required
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Final warning: verify your password immediately to avoid account suspension.</p>
+<a href="http://192.0.2.44/login">https://secure.example.com</a>
+</body></html>
